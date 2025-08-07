@@ -1,0 +1,3 @@
+version=4
+https://cgdb.github.io/ \
+  .*/cgdb-@ANY_VERSION@@ARCHIVE_EXT@
